@@ -17,11 +17,7 @@
   "license": "ISC",
   "homepage": "https://nobita4176.github.io/askkururu.com/",
   "devDependencies": {
-    "@types/jquery": "^3.5.32",
-    "@typescript-eslint/eslint-plugin": "^8.38.0",
-    "@typescript-eslint/parser": "^8.38.0",
-    "eslint": "^9.32.0",
-    "typescript": "^5.8.3",
-    "vite": "^7.0.6"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   }
 }
